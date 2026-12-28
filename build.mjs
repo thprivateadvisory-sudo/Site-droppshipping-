@@ -1,3 +1,4 @@
+import crypto_ from 'node:crypto';
 import fs from 'node:fs';
 import { createHash } from 'node:crypto';
 import guides from './contenu/guides.mjs';
@@ -30,6 +31,7 @@ const pied = `<footer><div class="large"><div class="cols"><div><a class="logo" 
 <div><h2>Aide</h2><ul><li><a href="/faq/">Questions fréquentes</a></li><li><a href="/livraison-retours/">Livraison et retours</a></li><li><a href="/retractation/">Se rétracter d’une commande</a></li><li><a href="/contact/">Contact</a></li></ul></div>
 <div><h2>Aurouge</h2><ul><li><a href="/a-propos/">Qui sommes-nous</a></li><li><a href="/cgv/">Conditions de vente</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/confidentialite/">Confidentialité</a></li></ul></div></div><p class="bas">© ${DATE.slice(0, 4)} Aurouge. Images d’illustration.</p></div></footer>`;
 const ORG = { '@type': 'Organization', '@id': U + '/#org', name: C.marque, url: U + '/', logo: U + '/img/logo-512.png', email: C.email };
+const VIMG = crypto_.createHash('sha1').update(['assets/img', 'assets/og'].flatMap(d => fs.readdirSync(d).sort().map(n => fs.readFileSync(`${d}/${n}`).toString('latin1'))).join('')).digest('hex').slice(0, 8); // change dès qu'une image change
 const urls = [];
 function page({ chemin, titre, desc, corps, ld = [], og = 'defaut', heros = false, index = true, date }) {
   const canon = U + chemin, noindex = !index || !C.indexable;
@@ -40,7 +42,7 @@ function page({ chemin, titre, desc, corps, ld = [], og = 'defaut', heros = fals
   const html = `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(t)}</title><meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${canon}"><meta name="robots" content="${noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'}"><meta property="og:type" content="website"><meta property="og:site_name" content="Aurouge"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="${esc(t)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canon}"><meta property="og:image" content="${U}/og/${og}.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#190A13">
 <link rel="preload" href="/polices/bricolage.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/style.css?v=${VCSS}"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/img/logo-180.png"><link rel="manifest" href="/manifest.webmanifest"><script type="application/ld+json">${JSON.stringify(graph).replace(/</g, '\\u003c')}</script><script src="/site.js?v=${VJS}" type="module"></script></head><body><a class="saut" href="#contenu">Aller au contenu</a>${heros ? '' : tete(chemin)}<main id="contenu">${corps}</main>${pied}</body></html>`;
-  const f = chemin === '/404' ? 'dist/404.html' : `dist${chemin}index.html`; fs.mkdirSync(f.replace(/[^/]+$/, ''), { recursive: true }); fs.writeFileSync(f, html.replace(/ ([:;?!»%])/g, '\u00a0$1').replace(/« /g, '«\u00a0')); // espaces insécables françaises
+  const f = chemin === '/404' ? 'dist/404.html' : `dist${chemin}index.html`; fs.mkdirSync(f.replace(/[^/]+$/, ''), { recursive: true }); fs.writeFileSync(f, html.replace(/\/(?:img|og)\/[\w.-]+\.(?:webp|png|jpg)/g, m => `${m}?v=${VIMG}`).replace(/ ([:;?!»%])/g, '\u00a0$1').replace(/« /g, '«\u00a0')); // espaces insécables françaises
 }
 const fil = l => ({ html: `<nav class="fil" aria-label="Fil d’Ariane"><ol><li><a href="/">Accueil</a></li>${l.map(([u, t], i) => `<li>${i === l.length - 1 ? `<span aria-current="page">${t}</span>` : `<a href="${u}">${t}</a>`}</li>`).join('')}</ol></nav>`,
   ld: { '@type': 'BreadcrumbList', itemListElement: [['/', 'Accueil'], ...l].map(([u, t], i) => ({ '@type': 'ListItem', position: i + 1, name: nu(t), item: U + u })) } });
