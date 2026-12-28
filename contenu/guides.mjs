@@ -36,6 +36,23 @@ ${sources('wunsch', 'sport', 'corps', 'aad')}`,
   faq: [['En combien de temps voit-on un résultat ?', 'Les essais sur la peau s’étalent sur plusieurs semaines, à raison de quelques séances par semaine. Aucun changement visible après une ou deux séances n’est à attendre.'], ['La lumière rouge remplace-t-elle un traitement ?', 'Non. Ne modifiez jamais un traitement pour l’essayer et parlez-en à votre médecin si vous êtes suivi.']],
 },
 {
+  slug: 'lumiere-rouge-sommeil', titre: 'Lumière rouge et sommeil : que valent les promesses ?', h1: 'La lumière rouge aide-t-elle à mieux dormir ?',
+  desc: 'Lampe rouge le soir ou panneau de lumière rouge : ce que l’on sait vraiment de leur effet sur le sommeil, et comment les utiliser sans se gêner.',
+  resume: 'Une ampoule rouge et un panneau ne font pas la même chose. Ce que l’on sait des deux.', produit: 'aurouge-91',
+  corps: `
+<p class="chapo">Deux idées circulent sous le même nom : remplacer l’éclairage du soir par une ampoule rouge, et s’exposer à un panneau puissant. Elles ne reposent pas sur les mêmes raisons.</p>
+<h2 id="ampoule">L’ampoule rouge du soir</h2>
+<p>La lumière vive, surtout bleue, envoie à l’horloge interne un signal de journée. Un éclairage faible et rouge la stimule beaucoup moins. L’intérêt vient donc de ce qu’on enlève : moins de lumière bleue, moins d’intensité. Une petite ampoule suffit, inutile d’acheter un panneau pour cela.</p>
+<h2 id="panneau">Le panneau : deux études, pas plus</h2>
+<p>Une revue publiée en 2025 a examiné les expositions du corps entier. Deux des études retenues rapportent une meilleure qualité de sommeil, mesurée par un questionnaire et par un capteur grand public. Les auteurs parlent d’une amélioration possible et demandent d’autres travaux. C’est une piste, pas une promesse de vente.</p>
+<h2 id="quand">À quelle heure faire sa séance ?</h2>
+<p>Un panneau reste une source très lumineuse. Si vous êtes sensible à la lumière le soir, terminez au moins une heure avant de vous coucher, ou passez votre séance au matin. Observez votre propre sommeil pendant deux semaines avant de conclure.</p>
+<h2 id="dabord">Ce qui passe avant</h2>
+<p>Des horaires de lever réguliers, de la lumière du jour le matin, une chambre fraîche et sombre. Ces habitudes coûtent zéro euro. Si vous dormez mal depuis plus d’un mois, parlez-en à votre médecin.</p>
+${sources('corps')}`,
+  faq: [['Peut-on dormir avec une lumière rouge allumée ?', 'L’obscurité reste préférable. S’il vous faut une veilleuse, une lumière rouge très faible gêne moins qu’une lumière blanche. N’utilisez jamais un panneau comme veilleuse.']],
+},
+{
   slug: 'choisir-panneau-lumiere-rouge', titre: 'Comment choisir un panneau de lumière rouge en 2027', h1: 'Choisir un panneau de lumière rouge sans se faire avoir',
   desc: 'Surface, irradiance, longueurs d’onde, normes, garantie : les critères qui comptent pour choisir un panneau de lumière rouge, et ceux à ignorer.',
   resume: 'Cinq critères qui comptent, trois arguments à ignorer, et les questions à poser avant de payer.', produit: 'aurouge-91',

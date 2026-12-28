@@ -1,6 +1,6 @@
 # Plan des 90 premiers jours
 
-**Semaine 1.** Acheter aurouge.fr, vérifier le nom sur data.inpi.fr, écrire aux quatre fournisseurs, commander les échantillons. Créer les comptes TikTok, Instagram et Google Merchant.
+**Semaine 1.** Acheter aurouge.fr (absent du DNS le 28 décembre 2026, donc très probablement libre), vérifier le nom sur data.inpi.fr, écrire aux quatre fournisseurs, commander les échantillons. Créer les comptes TikTok, Instagram et Google Merchant.
 
 **Semaines 2 et 3.** Brancher le domaine, rendre le site visible et l'envoyer à Google Search Console (sitemap : `/sitemap.xml`). Les guides commencent à se référencer pendant que les échantillons voyagent. C'est le gain le plus facile : n'attendez pas les ventes pour ça.
 
@@ -13,7 +13,7 @@
 **Semaines 9 à 12.** Collecter les avis (Trustpilot, Google). Démarcher 30 instituts, salles de sport et kinés autour de Paris : un professionnel achète un Duo plus vite qu'un particulier. Écrire un guide de plus par semaine à partir des questions reçues.
 
 ## Référencement : ce qui est fait, ce qui reste
-**Fait** : pages rapides, titres et descriptions uniques, données structurées, plan du site, images légères, 10 guides reliés aux fiches, calculateur de dose.
+**Fait** : pages rapides, titres et descriptions uniques, données structurées, plan du site, images légères, 11 guides reliés aux fiches, calculateur de dose.
 **Reste, et personne ne peut le faire à votre place en un jour** : l'ancienneté du domaine et les liens d'autres sites. Proposez le calculateur et le guide sur les watts à des blogs de sport et de bien-être : ce sont les deux pages qu'on a envie de citer.
 
 Aucun site neuf n'est premier sur Google à son lancement. Comptez 3 à 6 mois pour des positions utiles sur les requêtes précises, plus pour « panneau lumière rouge ».

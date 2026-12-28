@@ -5,7 +5,7 @@ N'activez rien avant l'ouverture des ventes, sauf la campagne « liste d'attente
 ## Google Ads, réseau de recherche
 Commencez ici : ces gens cherchent déjà le produit. Budget test : 15 € par jour pendant 14 jours.
 
-**Mots-clés (expression exacte)** : "panneau lumière rouge", "panneau led lumière rouge", "panneau lumière rouge infrarouge", "panneau photobiomodulation", "panneau lumière rouge corps entier", "lampe lumière rouge 660 nm 850 nm"
+**Mots-clés (expression exacte)** : "panneau lumière rouge", "panneau led lumière rouge", "panneau led rouge corps", "panneau led rouge visage", "panneau lumière rouge infrarouge", "panneau photobiomodulation", "panneau lumière rouge corps entier", "lampe lumière rouge 660 nm 850 nm"
 
 **À exclure** : led bar, voiture, vélo, aquarium, plante, horticole, néon, panneau routier, gratuit, occasion, notice, emploi, formation
 

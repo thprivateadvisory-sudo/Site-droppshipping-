@@ -1,6 +1,6 @@
 # Pourquoi ce produit, et combien il peut rapporter
 
-Recherches faites le 28 décembre 2026. Google Trends n'était pas accessible : la demande est jugée sur le marché, les prix et la concurrence, pas sur des volumes de recherche.
+Recherches faites le 28 décembre 2026. Google Trends a refusé les requêtes automatiques : les volumes de recherche restent à vérifier. Les suggestions Google en France montrent en revanche des recherches réelles : « panneau led rouge corps », « panneau led rouge visage », « lumière rouge thérapie avis », « lumière rouge sommeil avis ».
 
 ## Les candidats comparés
 
