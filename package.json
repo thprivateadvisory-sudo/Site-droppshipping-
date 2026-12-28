@@ -1,0 +1,10 @@
+{
+  "name": "aurouge", "private": true, "type": "module",
+  "scripts": {
+    "build": "node build.mjs && node outils/emballer.mjs",
+    "test": "node --test outils/*.test.js",
+    "dev": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "devDependencies": { "wrangler": "^4.177.0" }
+}

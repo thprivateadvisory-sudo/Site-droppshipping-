@@ -1,0 +1,19 @@
+{
+  "marque": "Aurouge",
+  "url": "https://aurouge.muddy-fog-dddb.workers.dev",
+  "indexable": false,
+  "ventes_ouvertes": false,
+  "fournisseur_valide": false,
+  "identite_confirmee": false,
+  "delai_livraison": "",
+  "email": "contact@chezfoyo.fr",
+  "editeur": {
+    "nom": "Thomas Hoenig, entrepreneur individuel",
+    "adresse": "200 rue de la Croix-Nivert, 75015 Paris",
+    "siret": "889 287 462 00036",
+    "tva": "",
+    "hebergeur": "Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, États-Unis",
+    "mediateur": "CM2C (Centre de la Médiation de la Consommation de Conciliateurs de Justice), 49 rue de Ponthieu, 75008 Paris, www.cm2c.net"
+  },
+  "liens_paiement": { "aurouge-47": "", "aurouge-91": "", "aurouge-duo": "" }
+}

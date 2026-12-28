@@ -1,0 +1,41 @@
+[
+  {
+    "id": "aurouge-47", "nom": "Aurouge 47", "prix": 590, "zone": "Visage, buste ou bas du dos",
+    "accroche": "Le panneau qui tient sur une table.",
+    "h": 47.3, "l": 30, "e": 6.6, "led": 150, "poids": 5.7, "panneaux": 1,
+    "titre": "Panneau lumière rouge Aurouge 47 : visage et buste",
+    "desc": "Panneau de lumière rouge et proche infrarouge de 47 × 30 cm, 150 LED. Se pose sur une table pour le visage et le buste. 590 €, livraison comprise.",
+    "texte": [
+      "Assis à votre bureau ou devant un miroir, vous avez le visage, le cou et le haut du buste dans la lumière. Pour le bas du dos, posez-le sur un banc et asseyez-vous dos au panneau.",
+      "C’est le bon point de départ si vous visez une zone précise. Si vous voulez éclairer les jambes, le dos entier ou tout le corps, prenez plus grand dès le départ : déplacer un petit panneau zone par zone multiplie la durée des séances, et c’est la première raison d’abandon."
+    ],
+    "pour": ["Vous visez surtout le visage ou une zone à la fois", "Vous avez peu de place", "Vous voulez pouvoir le ranger après usage"],
+    "contre": ["Vous voulez éclairer tout le corps debout", "Vous êtes deux à l’utiliser chaque jour, pressés le matin"]
+  },
+  {
+    "id": "aurouge-91", "nom": "Aurouge 91", "prix": 990, "zone": "Dos entier, buste ou jambes",
+    "accroche": "Une moitié de corps par séance.",
+    "h": 91, "l": 30, "e": 6.6, "led": 300, "poids": 10.8, "panneaux": 1,
+    "titre": "Panneau lumière rouge Aurouge 91 : dos, buste, jambes",
+    "desc": "Panneau de lumière rouge 660 nm et infrarouge 850 nm de 91 × 30 cm, 300 LED. Une moitié de corps par séance. 990 €, livraison comprise.",
+    "texte": [
+      "À 91 cm de haut, il couvre d’un coup le dos, des épaules aux hanches, ou les deux jambes. Une séance devant, une séance derrière, et l’essentiel du corps y est passé.",
+      "C’est le format le plus polyvalent de la gamme. Il se pose sur ses pieds, sur un banc ou un meuble bas, et il peut évoluer : un deuxième Aurouge 91 posé au-dessus donne l’équivalent de l’Aurouge Duo."
+    ],
+    "pour": ["Vous faites du sport et visez le dos ou les jambes", "Vous voulez un seul panneau pour plusieurs usages", "Vous envisagez de passer au corps entier plus tard"],
+    "contre": ["Vous ne visez que le visage : le 47 suffit", "Vous tenez à tout éclairer en une seule position"]
+  },
+  {
+    "id": "aurouge-duo", "nom": "Aurouge Duo", "prix": 1890, "zone": "Corps entier, debout",
+    "accroche": "Des épaules aux chevilles, en une position.",
+    "h": 182, "l": 30, "e": 6.6, "led": 600, "poids": 21.6, "panneaux": 2,
+    "titre": "Panneau lumière rouge corps entier Aurouge Duo, 182 cm",
+    "desc": "Deux panneaux de lumière rouge superposés, 182 × 30 cm et 600 LED, pour éclairer le corps entier debout. 1 890 €, livraison et support compris.",
+    "texte": [
+      "Deux panneaux de 91 cm montés l’un sur l’autre sur le même support. Vous restez debout devant, vous vous retournez à mi-séance, et c’est fini. Rien à déplacer.",
+      "Nous avons préféré deux modules à un seul bloc de 1,80 m. Chaque carton reste portable par une personne, passe dans un escalier, et si un module tombe en panne l’autre continue de fonctionner. Vous pouvez aussi les séparer et les utiliser dans deux pièces."
+    ],
+    "pour": ["Vous voulez la séance la plus courte pour tout le corps", "Vous êtes plusieurs à l’utiliser", "Vous avez un coin de mur libre de 60 cm de large"],
+    "contre": ["Votre plafond ou votre espace est très réduit", "Vous débutez et visez une seule zone"]
+  }
+]

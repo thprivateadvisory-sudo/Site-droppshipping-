@@ -1,0 +1,19 @@
+name = "aurouge"
+main = "worker/index.js"
+compatibility_date = "2026-12-01"
+account_id = "9ed1a01cb0cc27dcf9d6b107b7f97df5"
+workers_dev = true
+preview_urls = false
+
+[[durable_objects.bindings]]
+name = "REGISTRE"
+class_name = "Registre"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Registre"]
+
+# Secrets (npx wrangler secret put NOM) :
+#   ESPACE_MDP             mot de passe de l'espace privé
+#   STRIPE_WEBHOOK_SECRET  donné par outils/ouvrir-ventes.mjs
+#   RESEND_API_KEY         pour les e-mails automatiques (client, fournisseur, alertes)
