@@ -9,7 +9,7 @@ Boutique de panneaux de lumière rouge. Site statique généré par `build.mjs`,
 | `contenu/` | Guides, questions, pages légales |
 | `worker/` | Serveur : formulaires, webhook Stripe, espace privé, calcul du bénéfice |
 | `outils/` | Images, création des liens Stripe, tests |
-| `visuels/rendu.py` | Scènes 3D (Blender) |
+| `visuels/rendu.py` | Scènes 3D (Blender), qui ont servi de modèle aux images du site (générées ensuite avec Higgsfield) |
 | `marketing/` | Étude, fournisseurs, publicités, plan de 90 jours |
 
 ```
