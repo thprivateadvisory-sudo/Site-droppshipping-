@@ -3,20 +3,23 @@
 Lien pour toutes les publications : https://aurouge.muddy-fog-dddb.workers.dev/#ouverture
 (à remplacer par aurouge.fr quand le domaine sera branché)
 
+> Tant que les ventes sont fermées, gardez « inscrivez-vous sur la liste » : le visiteur ne peut pas encore payer.
+> Le jour de l'ouverture, remplacez cette phrase par « Livraison comprise en France métropolitaine. »
+
 ## 1-corps-entier.jpg
 Dix minutes debout, le matin, avant la douche.
 L'Aurouge Duo éclaire des épaules aux chevilles, en une position.
-Ouverture bientôt. Laissez votre e-mail, vous serez prévenu ce jour-là.
+Découvrez les trois tailles et inscrivez-vous sur la liste.
 
 ## 2-visage.jpg
 47 cm de haut : il tient à côté de l'écran.
 L'Aurouge 47 éclaire le visage, le cou et le buste. Lunettes de protection comprises.
-Ouverture bientôt. Inscrivez-vous pour être prévenu.
+Découvrez-le et inscrivez-vous sur la liste.
 
 ## 3-sport.jpg
 Les baskets encore aux pieds, on s'assoit dix minutes.
 L'Aurouge 91 se pose au sol pour les jambes, sur un banc pour le dos.
-Ouverture bientôt. Inscrivez-vous pour être prévenu.
+Découvrez-le et inscrivez-vous sur la liste.
 
 ## 4-tailles.jpg
 Visage ? 47 cm. Dos ou jambes ? 91 cm. Corps entier ? 182 cm.
